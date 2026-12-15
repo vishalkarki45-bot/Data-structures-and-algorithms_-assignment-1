@@ -1,0 +1,2 @@
+Array after removing duplicates:
+10 20 30 40
