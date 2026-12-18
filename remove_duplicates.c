@@ -1,42 +1,25 @@
-
 #include <stdio.h>
-
-int main()
-{
-    int a[100], n, i, j, k;
-
-    printf("Enter number of elements: ");
-    scanf("%d", &n);
-
-    printf("Enter elements: ");
-    for (i = 0; i < n; i++)
-    {
-        scanf("%d", &a[i]);
-    }
-
-    for (i = 0; i < n; i++)
-    {
-        for (j = i + 1; j < n; j++)
-        {
-            if (a[i] == a[j])
-            {
-                for (k = j; k < n - 1; k++)
-                {
-                    a[k] = a[k + 1];
-                }
-
-                n--;
-                j--;
-            }
-        }
-    }
-
-    printf("Array after removing duplicates: ");
-
-    for (i = 0; i < n; i++)
-    {
-        printf("%d ", a[i]);
-    }
-
-    return 0;
+int main() {
+ int n, i, j, k = 0;
+ int arr[1000], res[1000];
+ scanf("%d", &n);
+ for (i = 0; i < n; i++)
+ scanf("%d", &arr[i]);
+ for (i = 0; i < n; i++) {
+ int dup = 0;
+ for (j = 0; j < k; j++) {
+ if (res[j] == arr[i]) {
+ dup = 1;
+ break;
+ }
+ }
+ if (!dup)
+ res[k++] = arr[i];
+ }
+ printf("Array after removing duplicates: ");
+ for (i = 0; i < k; i++)
+ printf("%d ", res[i]);
+ return 0;
 }
+
+
