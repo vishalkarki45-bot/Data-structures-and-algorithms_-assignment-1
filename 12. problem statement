@@ -1,0 +1,13 @@
+12) Maximum Sum of K Consecutive Elements (Sliding Window Pattern)
+Problem Statement: Given an array of integers arr[] of size N and a positive integer K, find the
+maximum sum of any contiguous sub-segment (window) of exactly K elements.
+Example: Input: arr[] = {1, 4, 2, 10, 2}, K = 3 -> Output: 16 (The window [4, 2, 10] yields the max
+sum of 16).
+Constraints:
+• 1 <= K <= N <= 10^5
+• 0 <= arr[i] <= 10^4
+Input Format:
+Two space-separated integers: N (array size) and K (window size). N integers representing the
+array elements.
+Output Format:
+A single integer representing the maximum window sum. If N < K, return -1
