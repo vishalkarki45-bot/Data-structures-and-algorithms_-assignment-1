@@ -1,0 +1,3 @@
+ Output:
+After insertion: 10 20 25 30 40 50
+After deletion: 10 25 30 40 50 
