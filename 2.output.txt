@@ -1,0 +1,3 @@
+Output:
+Second largest: 34
+Second smallest: 10
